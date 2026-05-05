@@ -1,1 +1,1 @@
-# .github
+Future home of the XINFRA project.
